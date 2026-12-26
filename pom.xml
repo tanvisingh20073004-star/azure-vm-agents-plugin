@@ -35,7 +35,6 @@
         <gitHubRepo>jenkinsci/azure-vm-agents-plugin</gitHubRepo>
         <jenkins.baseline>2.568</jenkins.baseline>
         <jenkins.version>${jenkins.baseline}.3</jenkins.version>
-        <maven.compiler.release>25</maven.compiler.release>
         <maven.javadoc.skip>true</maven.javadoc.skip>
         <hpi.compatibleSinceVersion>883</hpi.compatibleSinceVersion>
         <ban-junit4-imports.skip>false</ban-junit4-imports.skip>
